@@ -106,7 +106,7 @@ $(document).ready(function () {
   const experienceEntries = [
     [new Date('2019-10-14'), new Date('2020-04-14')],
     [new Date('2020-12-14'), new Date('2022-07-14')],
-    [new Date('2023-03-14'), new Date()],
+    [new Date('2023-03-14'), new Date('2026-10-02')],
   ]
 
   function getYearsDifference(date1, date2) {
